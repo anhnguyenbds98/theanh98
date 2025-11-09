@@ -1,0 +1,11 @@
+document.querySelectorAll('.faq__question').forEach(button => {
+  button.addEventListener('click', () => {
+    const answer = button.nextElementSibling;
+    const isOpen = answer.style.display === 'block';
+    // đóng tất cả trước
+    document.querySelectorAll('.faq__answer').forEach(ans => ans.style.display = 'none');
+    if (!isOpen) {
+      answer.style.display = 'block';
+    }
+  });
+});

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trung tâm Hỗ trợ – Bất động sản Thế Anh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <h1 class="logo">BĐS Thế Anh</h1>
+      <nav class="nav">
+        <a href="#services">Dịch vụ</a>
+        <a href="#faq">Câu hỏi thường gặp</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__container">
+      <h2>Xin chào! BĐS Thế Anh có thể giúp gì cho bạn?</h2>
+      <p>Chúng tôi hỗ trợ mọi thắc mắc về đầu tư, bán/cho thuê bất động sản</p>
+      <input type="text" id="search" placeholder="Tìm kiếm câu hỏi…">
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="services__container">
+      <h3>Dịch vụ hỗ trợ</h3>
+      <div class="services__grid">
+        <div class="service-card">
+          <h4>Đăng tin & quảng bá</h4>
+          <p>Hướng dẫn cách đăng tin, tăng tiếp cận khách hàng.</p>
+        </div>
+        <div class="service-card">
+          <h4>Thanh toán & hóa đơn</h4>
+          <p>Hướng dẫn phương thức thanh toán và xuất hóa đơn.</p>
+        </div>
+        <div class="service-card">
+          <h4>Tài khoản người dùng</h4>
+          <p>Quản lý tài khoản, đổi mật khẩu, loại tài khoản.</p>
+        </div>
+        <div class="service-card">
+          <h4>Chính sách & quy định</h4>
+          <p>Thông tin các chính sách sử dụng dịch vụ & quảng cáo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="faq__container">
+      <h3>Câu hỏi thường gặp</h3>
+      <ul class="faq__list">
+        <li class="faq__item">
+          <button class="faq__question">Làm sao để đăng tin bất động sản?</button>
+          <div class="faq__answer">
+            <p>Bạn có thể vào mục “Đăng tin” → chọn loại bất động sản → điền thông tin …</p>
+          </div>
+        </li>
+        <li class="faq__item">
+          <button class="faq__question">Phương thức thanh toán nào được chấp nhận?</button>
+          <div class="faq__answer">
+            <p>Chúng tôi chấp nhận chuyển khoản, thẻ tín dụng và ví điện tử.</p>
+          </div>
+        </li>
+        <!-- Thêm câu hỏi khác -->
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact__container">
+      <h3>Liên hệ tư vấn</h3>
+      <p>📞 Hotline: <strong>0909 999 999</strong></p>
+      <p>✉️ Email: <strong>theanh.bds@gmail.com</strong></p>
+      <p>📍 Địa chỉ: Phường X, TP Vũng Tàu</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <p>© 2025 BĐS Thế Anh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
